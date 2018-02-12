@@ -1,0 +1,2 @@
+QT 5.8 32bit
+VS2013 32bit Win7-64
